@@ -1,0 +1,7 @@
+101,Organic Milk,5.5,25
+102,Whole Grain Bread,3.2,15
+103,Chocolate Bar,2.5,50
+104,Fresh Apples,4.0,40
+105,Orange Juice,6.0,20
+106,Cheddar Cheese,7.5,12
+107,Pasta 500g,1.8,100
